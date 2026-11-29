@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="106.7 126.6 77.0 46.7" width="256" height="256" fill="none" shape-rendering="geometricPrecision">
+  <defs>
+    
+      <clipPath id="glassmetric-gm-jewel-clip">
+        <polygon points="116.45,134.62 175.66,135.56 131.04,165.31 114.68,152.29" />
+      </clipPath>
+      <linearGradient id="glassmetric-gm-lam1" x1="116" y1="134" x2="174" y2="145" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#818cf8" />
+        <stop offset="46%" stop-color="#312e81" />
+        <stop offset="100%" stop-color="#151433" />
+      </linearGradient>
+      <linearGradient id="glassmetric-gm-lam2-bevel" x1="114" y1="147" x2="164" y2="147" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#ffedd5" />
+        <stop offset="50%" stop-color="#fb7185" />
+        <stop offset="100%" stop-color="#e11d48" />
+      </linearGradient>
+      <linearGradient id="glassmetric-gm-lam2-face" x1="140" y1="148" x2="128" y2="156" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#9f1239" />
+        <stop offset="52%" stop-color="#3f1229" />
+        <stop offset="100%" stop-color="#150d21" />
+      </linearGradient>
+      <linearGradient id="glassmetric-gm-lam3-face" x1="132" y1="158" x2="126" y2="166" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#3730a3" />
+        <stop offset="58%" stop-color="#161436" />
+        <stop offset="100%" stop-color="#070717" />
+      </linearGradient>
+      <linearGradient id="glassmetric-gm-outer-r" x1="176" y1="136" x2="131" y2="165" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#fb923c" stop-opacity="0.82" />
+        <stop offset="100%" stop-color="#818cf8" stop-opacity="0.72" />
+      </linearGradient>
+    
+  </defs>
+  <g>
+    <g clip-path="url(#glassmetric-gm-jewel-clip)">
+        <polygon points="116.45,134.62 175.66,135.56 131.04,165.31 114.68,152.29" fill="#040508" />
+        <rect x="112" y="134" width="66" height="10.6" fill="url(#glassmetric-gm-lam1)" />
+        <line x1="112" y1="135.4" x2="178" y2="135.4" stroke="#cbd5e1" stroke-width="0.9" opacity="0.55" />
+        <rect x="112" y="147.0" width="66" height="7.6" fill="url(#glassmetric-gm-lam2-face)" />
+        <rect x="112" y="147.0" width="66" height="1.9" fill="url(#glassmetric-gm-lam2-bevel)" />
+        <rect x="112" y="157.0" width="66" height="10.0" fill="url(#glassmetric-gm-lam3-face)" />
+        <line x1="112" y1="157.3" x2="178" y2="157.3" stroke="#94a3b8" stroke-width="0.9" opacity="0.62" />
+        <polygon points="116.45,134.62 130.66,134.85 119.26,155.94 114.68,152.29" fill="#ffffff" opacity="0.09" />
+      </g>
+      <polyline points="131.04,165.31 114.68,152.29 116.45,134.62 175.66,135.56" fill="none" stroke="rgba(226,232,240,0.34)" stroke-width="0.85" stroke-linejoin="round" />
+      <line x1="116.45" y1="134.62" x2="114.68" y2="152.29" stroke="rgba(255,255,255,0.52)" stroke-width="0.95" />
+      <line x1="175.66" y1="135.56" x2="131.04" y2="165.31" stroke="url(#glassmetric-gm-outer-r)" stroke-width="1.15" stroke-linecap="round" />
+  </g>
+</svg>

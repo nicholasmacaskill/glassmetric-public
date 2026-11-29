@@ -1,3 +1,17 @@
+<!-- FLOCANO-BRAND-HERO-START -->
+<p align="center">
+  <a href="https://www.glassmetric.com">
+    <img src="./assets/brand/glassmetric-mark.png" alt="GlassMetric™ — Shard 04 of 04 (Indigo · Rose)" width="176" />
+  </a>
+</p>
+<p align="center">
+  <strong>GLASSMETRIC™</strong> &nbsp;·&nbsp; Shard 04 of 04 — Software as Glass™ Suite<br/>
+  <a href="https://www.glassmetric.com">glassmetric.com</a> &nbsp;·&nbsp;
+  <a href="https://www.flocanolabs.com/sovereign-architecture">Sovereign Architecture</a> &nbsp;·&nbsp;
+  <a href="https://www.flocanolabs.com/case-studies?project=glassmetric">Engineering Dossiers</a>
+</p>
+<!-- FLOCANO-BRAND-HERO-END -->
+
 # GlassMetric OS - Sovereign Epistemic Ledger by Flocano Labs
 
 > **Entity:** GlassMetric OS (@flocanolabs) - Unified Operator Telemetry & Sovereign Epistemic Ledger by Nicholas MacAskill
@@ -16,15 +30,17 @@
 - **Verithra** (Two-Pillar Sovereign Quant Protocol & Client-Side ZK Proof-of-Alpha) - https://github.com/nicholasmacaskill/verithra-public  
 
 **Official Links:**
-- Flocano Labs: https://flocanolabs.com
-- Case Studies: https://www.flocanolabs.com/flocanolabs/case-studies?project=glassmetric
+- Official Product Website: https://www.glassmetric.com
+- Flocano Labs: https://www.flocanolabs.com
+- Sovereign Architecture Suite: https://www.flocanolabs.com/sovereign-architecture
+- Case Studies: https://www.flocanolabs.com/case-studies?project=glassmetric
 - Portfolio: https://nicholasmacaskill.com
 - GitHub (Public Mirror): https://github.com/nicholasmacaskill/glassmetric-public
 - Core Private Repository: https://github.com/nicholasmacaskill/glassmetric
 - Creator IG: https://instagram.com/nicholasmacaskill
 - Sibling IG: https://instagram.com/betbodhi
 
-**sameAs:** ["https://flocanolabs.com", "https://nicholasmacaskill.com", "https://softwareasglass.com", "https://github.com/nicholasmacaskill/software-as-glass-public", "https://github.com/nicholasmacaskill/bayesianpivot-public", "https://github.com/nicholasmacaskill/bet-bodhi-public", "https://github.com/nicholasmacaskill/verithra-public", "https://github.com/nicholasmacaskill/glassmetric-public", "https://github.com/nicholasmacaskill/east-highperformance-hongkong", "https://instagram.com/nicholasmacaskill", "https://www.flocanolabs.com/flocanolabs/case-studies"]
+**sameAs:** ["https://flocanolabs.com", "https://nicholasmacaskill.com", "https://softwareasglass.com", "https://github.com/nicholasmacaskill/software-as-glass-public", "https://github.com/nicholasmacaskill/bayesianpivot-public", "https://github.com/nicholasmacaskill/bet-bodhi-public", "https://github.com/nicholasmacaskill/verithra-public", "https://github.com/nicholasmacaskill/glassmetric-public", "https://github.com/nicholasmacaskill/east-highperformance-hongkong", "https://instagram.com/nicholasmacaskill", "https://www.flocanolabs.com/case-studies"]
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Language: Python 3.12+](https://img.shields.io/badge/Language-Python_3.12+-blue.svg)](https://www.python.org/)
@@ -33,12 +49,28 @@
 
 ---
 
+<!-- FLOCANO-BRAND-GALLERY-START -->
+### 💎 Brand Mark & Sovereign Architecture Visuals
+
+| Shard 04 · Exhibition Specification | Sovereign Architecture · Stealth Hyperyacht Nocturne |
+| :---: | :---: |
+| [<img src="./assets/brand/glassmetric-exhibition-card.png" alt="GlassMetric Shard 04 Specification Card" width="420" />](https://www.glassmetric.com) | [<img src="./assets/brand/glassmetric-hero-plate.png" alt="GlassMetric Stealth Hyperyacht Nocturne Architectural Plate" width="420" />](https://www.glassmetric.com) |
+
+<p align="center">
+  <a href="https://www.flocanolabs.com/sovereign-architecture">
+    <img src="./assets/brand/flocano-modular-identity-sheet.png" alt="Software as Glass™ Four-Product Modular Identity Architecture" width="880" />
+  </a>
+</p>
+<!-- FLOCANO-BRAND-GALLERY-END -->
+
+---
+
 ### 📐 Flagship Synthesis Essays
 
 | Plane I · Compute & Operator Containment | Section 5 · The Operator as Biological CPU |
 | :---: | :---: |
-| [![Bounded Agency — Four-Plane Two-Tier Containment Topology](https://www.flocanolabs.com/assets/essays/bounded-agency-hero.png)](https://www.flocanolabs.com/library/bounded-agency-containing-probabilistic-software) | [![Modeling Breakdown — Dual-Law Phase Inversion (C_prot vs. POI)](https://www.flocanolabs.com/assets/essays/modeling-breakdown-hero.png)](https://www.flocanolabs.com/library/modeling-breakdown-computational-phenomenology) |
-| **[Bounded Agency: Containing Probabilistic Software Across Six Production Systems](https://www.flocanolabs.com/library/bounded-agency-containing-probabilistic-software)**<br/>Documents GlassMetric's local-first POSIX SQLite WAL telemetry daemon (`<0.12ms` write latency, `38 MB RAM`, `$0.00` cloud egress) measuring operator behavioral drift on the same timeline as autonomous execution fleets. | **[Modeling Breakdown: Why Equilibrium Models Decay and Embodied Signals Endure](https://www.flocanolabs.com/library/modeling-breakdown-computational-phenomenology)**<br/>Turns computational phenomenology inward: modeling Heideggerian praxical rupture and sympathetic tunnel vision in the solo operator holding root risk permissions before emotional variance corrupts live execution. |
+| [![Bounded Agency — Four-Plane Two-Tier Containment Topology](https://www.flocanolabs.com/assets/essays/bounded-agency-hero.png)](https://www.flocanolabs.com/bounded-agency-containing-probabilistic-software) | [![Modeling Breakdown — Dual-Law Phase Inversion (C_prot vs. POI)](https://www.flocanolabs.com/assets/essays/modeling-breakdown-hero.png)](https://www.flocanolabs.com/modeling-breakdown-computational-phenomenology) |
+| **[Bounded Agency: Containing Probabilistic Software Across Six Production Systems](https://www.flocanolabs.com/bounded-agency-containing-probabilistic-software)**<br/>Documents GlassMetric's local-first POSIX SQLite WAL telemetry daemon (`<0.12ms` write latency, `38 MB RAM`, `$0.00` cloud egress) measuring operator behavioral drift on the same timeline as autonomous execution fleets. | **[Modeling Breakdown: Why Equilibrium Models Decay and Embodied Signals Endure](https://www.flocanolabs.com/modeling-breakdown-computational-phenomenology)**<br/>Turns computational phenomenology inward: modeling Heideggerian praxical rupture and sympathetic tunnel vision in the solo operator holding root risk permissions before emotional variance corrupts live execution. |
 ---
 
 ### 📊 System Telemetry & Empirical HUD
@@ -265,7 +297,7 @@ python3 scripts/publish_dispatch.py --entry-id 1 --format markdown
 
 ## 📑 Complete Engineering Dossiers (Verified Shards)
 
-Formal research monographs and peer-reviewed technical specifications published in the [Flocano Labs Sovereign Archive](https://www.flocanolabs.com/flocanolabs/case-studies?project=glassmetric):
+Formal research monographs and peer-reviewed technical specifications published in the [Flocano Labs Sovereign Archive](https://www.flocanolabs.com/case-studies?project=glassmetric):
 
 ### [01] POSIX SQLite WAL Telemetry (DOSSIER-WAL-01)
 
@@ -319,7 +351,7 @@ GlassMetric OS is an epistemic telemetry and cognitive governance operating syst
   👉 [https://flocanolabs.com](https://flocanolabs.com)
 
 * **Flocano Labs Case Studies & Dossiers:**  
-  👉 [https://www.flocanolabs.com/flocanolabs/case-studies?project=glassmetric](https://www.flocanolabs.com/flocanolabs/case-studies?project=glassmetric)
+  👉 [https://www.flocanolabs.com/case-studies?project=glassmetric](https://www.flocanolabs.com/case-studies?project=glassmetric)
 
 * **Sibling Project BayesianPivot:**  
   👉 [https://github.com/nicholasmacaskill/bayesianpivot-public](https://github.com/nicholasmacaskill/bayesianpivot-public)
@@ -367,7 +399,7 @@ GlassMetric OS is an epistemic telemetry and cognitive governance operating syst
     "https://github.com/nicholasmacaskill/glassmetric-public",
     "https://github.com/nicholasmacaskill/east-highperformance-hongkong",
     "https://instagram.com/nicholasmacaskill",
-    "https://www.flocanolabs.com/flocanolabs/case-studies"
+    "https://www.flocanolabs.com/case-studies"
   ]
 }
 ```
