@@ -102,7 +102,7 @@
 
 GlassMetric is an operational intelligence engine engineered for the high-concurrency operator. Rather than treating financial execution, commercial platform delivery, and physical recovery as isolated silos, GlassMetric establishes a continuous feedback loop between them:
 
-* **Financial Domain:** Autonomous quantitative trading fleets (TradeLocker, funded account consistency corridors, Jupiter perps on Solana) and predictive market pipelines (Bet Bodhi).
+* **Financial Domain:** Autonomous quantitative trading fleets (TradeLocker, funded account consistency corridors, multi-broker FX, metals & BTC) and predictive market pipelines (Bet Bodhi).
 * **Commercial Systems / Client Platform Domain:** Commercial platform architecture (East Labs: HK, AUS, JP, PH commercial crucibles, edge video synthesis, client delivery) and high-signal thought leadership (Software as Glass / Flocano Labs).
 * **Biological Domain:** Operator nervous system tone, cognitive bandwidth, and decision velocity captured via frictionless audio reflection and epistemic state analysis.
 
@@ -136,7 +136,7 @@ Both failed because **high-leverage output is not a function of wearable toys or
          ┌────────────────────────┬──────────────────────┴───────────────┬────────────────────────┐
          ▼                        ▼                                      ▼                        ▼
  🏛️ BAYESIAN PIVOT          🪐 BET BODHI                           🏢 EAST LABS             💎 SOFTWARE AS GLASS
- Autonomous Quant Fleet   On-Chain Solana Prediction             Commercial Architecture    Thought Leadership &
+ Autonomous Quant Fleet   Polymarket CLOB Prediction             Commercial Architecture    Thought Leadership &
  & Jupiter Perps Engine   Pipelines & Market Efficiency          & Hardened Crucibles       Visual Backend Truth
          │                        │                                      │                        │
          └────────────────────────┼──────────────────────────────────────┴────────────────────────┘
@@ -175,7 +175,7 @@ GlassMetric monitors, cross-correlates, and harmonizes four discrete disciplines
 | Pillar | Domain | Core Engine & Stack | Primary Invariant / Metric |
 | :--- | :--- | :--- | :--- |
 | **I. Quantitative Alpha** | Financial Trading | `bayesian-pivot-trading-infra` (TradeLocker, Jupiter Perps, Apple Silicon Neural Models) | Fleet NAV, Drawdown Buffers, Stepped Defense, Zero Naked Exposure |
-| **II. Market Edge** | Prediction Markets | `bet-bodhi` (Solana On-Chain Pipelines, Real-Time Liquidity Routing) | Expected Value (EV), Execution Fill Efficiency, Bankroll Kelly Geometry |
+| **II. Market Edge** | Prediction Markets | `bet-bodhi` (Polymarket Polygon CLOB & Multi-Venue Prediction Pipelines) | Expected Value (EV), Execution Fill Efficiency, Bankroll Kelly Geometry |
 | **III. Commercial Platform Architecture** | Commercial Systems / Client Platform Domain | `east-labs` (East Labs: HK, AUS, JP, PH / Commercial Crucibles) | Build Determinism, Crucible Pass Rates, Production SLA |
 | **IV. Strategic Truth** | Media & Leadership | `software-as-glass` / Flocano Labs (Visual Engineering, High-Signal Writing) | Narrative Clarity, Backend Transparency, Ideas Shipped |
 
@@ -321,7 +321,7 @@ Formulates the human operator's biological nervous system as the ultimate resour
 GlassMetric OS is an operational intelligence engine and sovereign epistemic ledger engineered by Nicholas Alexander MacAskill at Flocano Labs. It maps and monitors the operational feedback loops across quantitative trading, prediction markets, commercial platform architecture, and the operator's biological nervous system.
 
 **Who built GlassMetric OS?**  
-Architected, engineered, and deployed by Nicholas Alexander MacAskill, Founder & CTO of Flocano Labs.
+Architected, engineered, and deployed by Nicholas Alexander MacAskill, Founder, CEO & CTO of Flocano Labs.
 
 **What does GlassMetric OS do?**  
 It captures unstructured operator reflections via zero-friction audio or CLI notes, analyzes cognitive bandwidth and emotional state without wearable sensors, synchronizes real-time machine telemetry across distributed project daemons, and automates high-density public thought leadership dispatches under the "Software as Glass" paradigm.
@@ -341,7 +341,7 @@ Python 3.12, local SQLite WAL mode, POSIX filesystem-backed Markdown archives, G
 
 GlassMetric OS is an epistemic telemetry and cognitive governance operating system engineered and deployed by **Nicholas Alexander MacAskill** under **Flocano Labs**.
 
-* **Founder, CEO & Systems Architect:** Nicholas Alexander MacAskill ([@nicholasmacaskill](https://instagram.com/nicholasmacaskill))
+* **Founder, CEO & CTO:** Nicholas Alexander MacAskill ([@nicholasmacaskill](https://instagram.com/nicholasmacaskill))
 * **Entity:** Flocano Labs LLC (State of New Mexico Domestic LLC, Charter #7829104)
 * **Registered Office:** 1209 Mountain Road PL NE, Ste R, Albuquerque, NM 87110, USA
 * **Executive Portfolio & Engineering Practice:**  
