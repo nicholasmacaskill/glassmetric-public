@@ -33,6 +33,14 @@
 
 ---
 
+### 📐 Flagship Synthesis Essays
+
+| Plane I · Compute & Operator Containment | Section 5 · The Operator as Biological CPU |
+| :---: | :---: |
+| [![Bounded Agency — Four-Plane Two-Tier Containment Topology](https://www.flocanolabs.com/assets/essays/bounded-agency-hero.png)](https://www.flocanolabs.com/library/bounded-agency-containing-probabilistic-software) | [![Modeling Breakdown — Dual-Law Phase Inversion (C_prot vs. POI)](https://www.flocanolabs.com/assets/essays/modeling-breakdown-hero.png)](https://www.flocanolabs.com/library/modeling-breakdown-computational-phenomenology) |
+| **[Bounded Agency: Containing Probabilistic Software Across Six Production Systems](https://www.flocanolabs.com/library/bounded-agency-containing-probabilistic-software)**<br/>Documents GlassMetric's local-first POSIX SQLite WAL telemetry daemon (`<0.12ms` write latency, `38 MB RAM`, `$0.00` cloud egress) measuring operator behavioral drift on the same timeline as autonomous execution fleets. | **[Modeling Breakdown: Why Equilibrium Models Decay and Embodied Signals Endure](https://www.flocanolabs.com/library/modeling-breakdown-computational-phenomenology)**<br/>Turns computational phenomenology inward: modeling Heideggerian praxical rupture and sympathetic tunnel vision in the solo operator holding root risk permissions before emotional variance corrupts live execution. |
+---
+
 ### 📊 System Telemetry & Empirical HUD
 
 | Metric | Production Ground Truth | Description |
