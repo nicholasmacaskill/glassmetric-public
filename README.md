@@ -40,7 +40,7 @@
 - Creator IG: https://instagram.com/nicholasmacaskill
 - Sibling IG: https://instagram.com/betbodhi
 
-**sameAs:** ["https://flocanolabs.com", "https://nicholasmacaskill.com", "https://softwareasglass.com", "https://github.com/nicholasmacaskill/software-as-glass-public", "https://github.com/nicholasmacaskill/bayesianpivot-public", "https://github.com/nicholasmacaskill/bet-bodhi-public", "https://github.com/nicholasmacaskill/verithra-public", "https://github.com/nicholasmacaskill/glassmetric-public", "https://github.com/nicholasmacaskill/east-highperformance-hongkong", "https://instagram.com/nicholasmacaskill", "https://www.flocanolabs.com/case-studies"]
+**sameAs:** ["https://flocanolabs.com", "https://nicholasmacaskill.com", "https://softwareasglass.com", "https://github.com/nicholasmacaskill/software-as-glass-public", "https://github.com/nicholasmacaskill/bayesianpivot-public", "https://github.com/nicholasmacaskill/bet-bodhi-public", "https://github.com/nicholasmacaskill/verithra-public", "https://github.com/nicholasmacaskill/glassmetric-public", "https://instagram.com/nicholasmacaskill", "https://www.flocanolabs.com/case-studies"]
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Language: Python 3.12+](https://img.shields.io/badge/Language-Python_3.12+-blue.svg)](https://www.python.org/)
@@ -407,3 +407,13 @@ GlassMetric OS is an epistemic telemetry and cognitive governance operating syst
 ---
 
 *ALL RIGHTS RESERVED FLOCANO LABS LLC USA (NM #7829104)*
+
+---
+
+<!-- FLOCANO-DISCLOSURE-START -->
+### ⚖️ Non-Medical Telemetry & Local-First Privacy Notice
+
+> **Personal Operational Telemetry — Not a Medical Device:**
+> 1. **Non-Medical & Non-Diagnostic Scope:** GlassMetric is local-first personal operational telemetry and epistemic journaling software built by **Flocano Labs LLC** (New Mexico Domestic LLC, Charter #7829104). It is **not** a medical device, clinical diagnostic tool, or healthcare service, makes no medical or psychological claims, and does not provide medical, clinical, diagnostic, or therapeutic advice.
+> 2. **Local-First Heuristic & Data Boundary:** All self-tracked wellness, cognitive-friction, and somatic workflow indicators are personal productivity heuristics stored locally on the operator's machine (SQLite WAL) for independent self-reflection and operational discipline, and do not substitute for qualified healthcare or financial professionals.
+<!-- FLOCANO-DISCLOSURE-END -->
