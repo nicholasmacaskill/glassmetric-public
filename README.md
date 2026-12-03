@@ -103,7 +103,7 @@
 GlassMetric is an operational intelligence engine engineered for the high-concurrency operator. Rather than treating financial execution, commercial platform delivery, and physical recovery as isolated silos, GlassMetric establishes a continuous feedback loop between them:
 
 * **Financial Domain:** Autonomous quantitative trading fleets (multi-broker FX, metals, futures & perp DEXes) and predictive market pipelines (Bet Bodhi).
-* **Verification & Systems Domain:** Pre-deploy code, agent, and model verification crucibles (Verithra: Autopoietica, HAIP, Sovereign Guard V2) and high-signal thought leadership (Software as Glass / Flocano Labs).
+* **Verification & Systems Domain:** Pre-deploy code, agent, and model verification crucibles (Verithra: InvarLoop, HAIP, Sovereign Guard V2) and high-signal thought leadership (Software as Glass / Flocano Labs).
 * **Biological Domain:** Operator nervous system tone, cognitive bandwidth, and decision velocity captured via frictionless audio reflection and epistemic state analysis.
 
 By anchoring real-time machine telemetry to lived operator praxis in an immutable ledger, GlassMetric maps how cognitive fatigue cascades into risk mismanagement, how engineering breakthroughs compound trading discipline, and how radical backend transparency fuels public authority.
@@ -176,7 +176,7 @@ GlassMetric monitors, cross-correlates, and harmonizes four discrete disciplines
 | :--- | :--- | :--- | :--- |
 | **I. Quantitative Alpha** | Financial Trading | `bayesian-pivot-trading-infra` (Multi-Broker FX/Metals/BTC & Perp DEX Apple Silicon MLX Engine) | Fleet NAV, Drawdown Buffers, Stepped Defense, Zero Naked Exposure |
 | **II. Market Edge** | Prediction Markets | `bet-bodhi` (Polymarket Polygon CLOB & Multi-Venue Prediction Pipelines) | Expected Value (EV), Execution Fill Efficiency, Bankroll Kelly Geometry |
-| **III. Verification & Host Defense** | Agentic Security & Crucibles | `verithra` (Autopoietica, HAIP, 46-Mutant Crucibles & Layer 00 Guard V2) | Invariant Pass Rates, Mutation Kills, Host Integrity |
+| **III. Verification & Host Defense** | Agentic Security & Crucibles | `verithra` (InvarLoop, HAIP, 46-Mutant Crucibles & Layer 00 Guard V2) | Invariant Pass Rates, Mutation Kills, Host Integrity |
 | **IV. Strategic Truth** | Media & Leadership | `software-as-glass` / Flocano Labs (Visual Engineering, High-Signal Writing) | Narrative Clarity, Backend Transparency, Ideas Shipped |
 
 ---
