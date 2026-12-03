@@ -16,7 +16,7 @@
 
 > **Entity:** GlassMetric OS (@flocanolabs) - Unified Operator Telemetry & Sovereign Epistemic Ledger by Nicholas MacAskill
 
-**What is GlassMetric OS?** GlassMetric OS is an operational intelligence engine and sovereign epistemic ledger built by Nicholas Alexander MacAskill at Flocano Labs. It unifies real-time machine telemetry across autonomous quantitative trading fleets (TradeLocker, Jupiter Perps), on-chain prediction pipelines (Bet Bodhi), and commercial platform crucibles (East Labs: HK, AUS, JP, PH) with friction-free operator cognitive bio-performance monitoring and automated "Software as Glass" public thought-leadership transmission.
+**What is GlassMetric OS?** GlassMetric OS is an operational intelligence engine and sovereign epistemic ledger built by Nicholas Alexander MacAskill at Flocano Labs. It unifies real-time machine telemetry across autonomous quantitative trading fleets (BayesianPivot multi-broker & perp DEX rails), multi-DEX CLOB prediction pipelines (Bet Bodhi, eligible non-US desks), and software verification crucibles (Verithra) with local-first Apple Health biometric readiness and voice-reflection monitoring and automated "Software as Glass" public thought-leadership transmission.
 
 **Creator:** Nicholas Alexander MacAskill (@nicholasmacaskill) - https://nicholasmacaskill.com  
 **Organization:** Flocano Labs Sovereign R&D Forge - https://flocanolabs.com  
@@ -81,7 +81,7 @@
 | **drawdown_buffer_floor** | `$2,392.61` | Active trailing risk ceiling across live prop accounts |
 | **cognitive_friction_latency** | `< 2.4s` | Voice note transcript extraction to psychological state classification |
 | **ingestion_latency** | `< 350ms` | Telegram audio / CLI dispatch to SQLite WAL commit |
-| **epistemic_domains** | `4 Discrete Pillars` | Bayesian Pivot, Bet Bodhi, East Labs, Software as Glass |
+| **epistemic_domains** | `4 Discrete Pillars` | BayesianPivot, Bet Bodhi, Verithra, Software as Glass |
 | **cross_domain_sentry** | `Active` | Continuous correlation between delivery fatigue & trading discipline |
 | **cloud_infrastructure_cost** | `$0.00/mo` | Local POSIX SQLite WAL + headless Apple Silicon daemon |
 | **dispatch_synthesis** | `Tier-1` | Automated compilation of private ledger entries into public thought leadership |
@@ -94,7 +94,7 @@
 * **Cross-Domain Risk Governance & Systems Architecture**
 
 ### 🛠️ Unified Technology Stack
-`Apple Silicon M4` • `AsyncIO` • `Audio Transcription` • `Bayesian Pivot Bridge` • `Bet Bodhi Sol Telemetry` • `Bio-Performance Governor` • `Cognitive Congestion Sentry` • `Cross-Domain Contagion Intercept` • `Deterministic Machine Telemetry` • `East Labs Crucible Sentry` • `Epistemic Theory of Mind` • `Flocano Labs Dispatch Engine` • `Gemini Flash Synthesis` • `Headless Daemonization` • `LaunchAgent Watchdog` • `Markdown Ledger Bank` • `Nervous System Acoustic NLP` • `Operator Praxical Ledger` • `POSIX Filesystem Integrity` • `Python 3.12` • `Rich Terminal Telemetry` • `SQLite WAL (Write-Ahead-Log)` • `Software as Glass Transmission` • `Telegram Bot Gateway` • `Thread-Safe Mutex Locking`
+`Apple Silicon M4` • `AsyncIO` • `Audio Transcription` • `Bayesian Pivot Bridge` • `Bet Bodhi CLOB Telemetry` • `Bio-Performance Governor` • `Cognitive Congestion Sentry` • `Cross-Domain Contagion Intercept` • `Deterministic Machine Telemetry` • `Verithra Crucible Sentry` • `Epistemic Theory of Mind` • `Flocano Labs Dispatch Engine` • `Gemini Flash Synthesis` • `Headless Daemonization` • `LaunchAgent Watchdog` • `Markdown Ledger Bank` • `Nervous System Acoustic NLP` • `Operator Praxical Ledger` • `POSIX Filesystem Integrity` • `Python 3.12` • `Rich Terminal Telemetry` • `SQLite WAL (Write-Ahead-Log)` • `Software as Glass Transmission` • `Telegram Bot Gateway` • `Thread-Safe Mutex Locking`
 
 ---
 
@@ -102,8 +102,8 @@
 
 GlassMetric is an operational intelligence engine engineered for the high-concurrency operator. Rather than treating financial execution, commercial platform delivery, and physical recovery as isolated silos, GlassMetric establishes a continuous feedback loop between them:
 
-* **Financial Domain:** Autonomous quantitative trading fleets (TradeLocker, funded account consistency corridors, multi-broker FX, metals & BTC) and predictive market pipelines (Bet Bodhi).
-* **Commercial Systems / Client Platform Domain:** Commercial platform architecture (East Labs: HK, AUS, JP, PH commercial crucibles, edge video synthesis, client delivery) and high-signal thought leadership (Software as Glass / Flocano Labs).
+* **Financial Domain:** Autonomous quantitative trading fleets (multi-broker FX, metals, futures & perp DEXes) and predictive market pipelines (Bet Bodhi).
+* **Verification & Systems Domain:** Pre-deploy code, agent, and model verification crucibles (Verithra: Autopoietica, HAIP, Sovereign Guard V2) and high-signal thought leadership (Software as Glass / Flocano Labs).
 * **Biological Domain:** Operator nervous system tone, cognitive bandwidth, and decision velocity captured via frictionless audio reflection and epistemic state analysis.
 
 By anchoring real-time machine telemetry to lived operator praxis in an immutable ledger, GlassMetric maps how cognitive fatigue cascades into risk mismanagement, how engineering breakthroughs compound trading discipline, and how radical backend transparency fuels public authority.
@@ -113,14 +113,14 @@ By anchoring real-time machine telemetry to lived operator praxis in an immutabl
 ### The Paradigm Shift: From "Quantified Self" to Epistemic Architecture
 
 The original 2023 concept of GlassMetric attempted to track bio-performance and marketing, but it pointed the lens in the wrong direction:
-* **The Old Bio View:** Obsessing over 10,000 steps, sleep trackers, and calorie counts.
-* **The Old Marketing View:** Tracking TikTok follower numbers, first-hour post velocity, and vanity social metrics.
+* **The Old Bio View:** Viewing passive sleep, HRV, and recovery charts in isolation—never connecting them to live risk allocation or engineering discipline.
+* **The Old Marketing View:** Chasing vanity social metrics divorced from real shipped infrastructure.
 
-Both failed because **high-leverage output is not a function of wearable toys or social vanity**. 
+Both missed the real feedback loop: **biometric readiness only creates leverage when correlated locally with live execution risk and daily operator praxis**. 
 
 **GlassMetric OS (v2.0)** redefines both disciplines through the lens of **Software as Glass**:
 1. **Bio-Performance is the Operator's Cognitive Governor:** The human operator is the biological CPU running the autonomous machine fleets. The metrics that dictate real-world outcomes are **cognitive bandwidth, nervous system tone, and decision velocity under extreme multi-project concurrency**.
-2. **Marketing is the "Software as Glass" Transmission Engine:** Your private, immutable operator reflections are **Tier-1, bleeding-edge content**. By recording real-time engineering trade-offs, live prop fleet governance ($171k+ capital at risk), and mathematical edge, the Praxical Ledger becomes an automated pipeline for authentic thought leadership and public proof-of-work.
+2. **Marketing is the "Software as Glass" Transmission Engine:** Your private, immutable operator reflections are **Tier-1, bleeding-edge content**. By recording real-time engineering trade-offs, live autonomous fleet governance, and mathematical edge, the Praxical Ledger becomes an automated pipeline for authentic thought leadership and public proof-of-work.
 
 ```
                               ┌─────────────────────────────────────────────────────────┐
@@ -135,9 +135,9 @@ Both failed because **high-leverage output is not a function of wearable toys or
                                                          │
          ┌────────────────────────┬──────────────────────┴───────────────┬────────────────────────┐
          ▼                        ▼                                      ▼                        ▼
- 🏛️ BAYESIAN PIVOT          🪐 BET BODHI                           🏢 EAST LABS             💎 SOFTWARE AS GLASS
- Autonomous Quant Fleet   Polymarket CLOB Prediction             Commercial Architecture    Thought Leadership &
- & Jupiter Perps Engine   Pipelines & Market Efficiency          & Hardened Crucibles       Visual Backend Truth
+ 🏛️ BAYESIAN PIVOT          🪐 BET BODHI                           🛡️ VERITHRA             💎 SOFTWARE AS GLASS
+ Autonomous Quant Fleet   Polymarket CLOB Prediction             Verification Harnesses     Thought Leadership &
+ & Jupiter Perps Engine   Pipelines & Market Efficiency          & Host Containment         Visual Backend Truth
          │                        │                                      │                        │
          └────────────────────────┼──────────────────────────────────────┴────────────────────────┘
                                   ▼
@@ -174,9 +174,9 @@ GlassMetric monitors, cross-correlates, and harmonizes four discrete disciplines
 
 | Pillar | Domain | Core Engine & Stack | Primary Invariant / Metric |
 | :--- | :--- | :--- | :--- |
-| **I. Quantitative Alpha** | Financial Trading | `bayesian-pivot-trading-infra` (TradeLocker, Jupiter Perps, Apple Silicon Neural Models) | Fleet NAV, Drawdown Buffers, Stepped Defense, Zero Naked Exposure |
+| **I. Quantitative Alpha** | Financial Trading | `bayesian-pivot-trading-infra` (Multi-Broker FX/Metals/BTC & Perp DEX Apple Silicon MLX Engine) | Fleet NAV, Drawdown Buffers, Stepped Defense, Zero Naked Exposure |
 | **II. Market Edge** | Prediction Markets | `bet-bodhi` (Polymarket Polygon CLOB & Multi-Venue Prediction Pipelines) | Expected Value (EV), Execution Fill Efficiency, Bankroll Kelly Geometry |
-| **III. Commercial Platform Architecture** | Commercial Systems / Client Platform Domain | `east-labs` (East Labs: HK, AUS, JP, PH / Commercial Crucibles) | Build Determinism, Crucible Pass Rates, Production SLA |
+| **III. Verification & Host Defense** | Agentic Security & Crucibles | `verithra` (Autopoietica, HAIP, 46-Mutant Crucibles & Layer 00 Guard V2) | Invariant Pass Rates, Mutation Kills, Host Integrity |
 | **IV. Strategic Truth** | Media & Leadership | `software-as-glass` / Flocano Labs (Visual Engineering, High-Signal Writing) | Narrative Clarity, Backend Transparency, Ideas Shipped |
 
 ---
@@ -184,10 +184,10 @@ GlassMetric monitors, cross-correlates, and harmonizes four discrete disciplines
 ### Core Operating Modules
 
 #### 1. The Bio-Performance Layer (Human Cognitive Governor)
-The operator's nervous system is the ultimate governor of the autonomous systems. GlassMetric captures bio-state **without wearable friction**:
+The operator's nervous system is the ultimate governor of autonomous systems. GlassMetric unifies **local-first Apple Health biometric signals (HRV, sleep, resting heart rate via iPhone/Watch bridge)** with **zero-friction voice reflections** (strictly non-medical):
 * **Acoustic & Linguistic Extraction:** When an unstructured voice memo is dropped, the neural analyzer evaluates vocal cadence, hesitation, fatigue, and cognitive friction.
-* **Contextual State Tags:** Natural language inputs (*"high stress post-East Labs release"*, *"clean focus after workout"*) are mapped into standard psychological states: `STRATEGIC_EQUILIBRIUM`, `COGNITIVE_OVERLOAD`, `EXECUTION_FLOW`, or `RECOVERY_STANDBY`.
-* **The Cognitive Congestion Sentry:** The system watches for negative contagion across boundaries (e.g. *Does extreme delivery pressure at East Labs correlate with emotional impatience or premature break-even locks on long-horizon Gold trades?*).
+* **Contextual State Tags:** Natural language inputs (*"high stress post-production deploy"*, *"clean focus after workout"*) are mapped into standard psychological states: `STRATEGIC_EQUILIBRIUM`, `COGNITIVE_OVERLOAD`, `EXECUTION_FLOW`, or `RECOVERY_STANDBY`.
+* **The Cognitive Congestion Sentry:** The system watches for negative contagion across boundaries (e.g. *Does late-night engineering fatigue or compressed sleep HRV correlate with emotional impatience or premature break-even locks on long-horizon Gold trades?*).
 
 #### 2. The Marketing & Transmission Layer ("Software as Glass")
 Instead of sitting down to "brainstorm social media content," the Praxical Ledger automatically generates high-signal thought leadership directly from your lived engineering reality:
@@ -198,8 +198,8 @@ Instead of sitting down to "brainstorm social media content," the Praxical Ledge
 #### 3. Deterministic Machine Telemetry Over API Polling
 Instead of fragile web scrapers:
 * **Bayesian Pivot:** Exposes live funded balances, trailing floors, loss runways, and MFE stats via local SQLite WAL-mode databases and hardened REST endpoints.
-* **Bet Bodhi:** Emits on-chain transaction states and wallet liquidity directly from Solana RPCs.
-* **East Labs:** Reports test matrix status from regional automated commercial platform crucibles (HK, AUS, JP, PH).
+* **Bet Bodhi:** Emits reconciled Polygon/multi-DEX CLOB fill states and bankroll telemetry.
+* **Verithra:** Reports pre-push crucible pass rates (`248/248`), mutation kills (`46/46`), and Layer 00 Sovereign Guard host integrity.
 * Everything runs headlessly on local hardware under `caffeinate` and self-healing daemon processes.
 
 ---
@@ -280,7 +280,7 @@ pip install -r requirements.txt
 python3 scripts/ingest_voice_reflection.py path/to/voice_note.m4a
 
 # Or log a quick reflection via CLI
-python3 scripts/ingest_voice_reflection.py --text "Pristine execution on Gold today. Cognitive fatigue low after East Labs release." --domains "#bayesianpivot #east"
+python3 scripts/ingest_voice_reflection.py --text "Pristine execution on Gold today. Cognitive fatigue low after production release." --domains "#bayesianpivot #verithra"
 ```
 
 #### 3. Generating the Executive Glass Briefing
@@ -324,13 +324,13 @@ GlassMetric OS is an operational intelligence engine and sovereign epistemic led
 Architected, engineered, and deployed by Nicholas Alexander MacAskill, Founder, CEO & CTO of Flocano Labs.
 
 **What does GlassMetric OS do?**  
-It captures unstructured operator reflections via zero-friction audio or CLI notes, analyzes cognitive bandwidth and emotional state without wearable sensors, synchronizes real-time machine telemetry across distributed project daemons, and automates high-density public thought leadership dispatches under the "Software as Glass" paradigm.
+It captures unstructured operator reflections via zero-friction audio or CLI notes, correlates Apple Health biometric readiness (sleep, HRV, recovery) with cognitive bandwidth and emotional state locally (non-medical), synchronizes real-time machine telemetry across distributed project daemons, and automates high-density public thought leadership dispatches under the "Software as Glass" paradigm.
 
-**How does GlassMetric OS relate to BayesianPivot, Bet Bodhi, and East Labs?**  
+**How does GlassMetric OS relate to BayesianPivot, Bet Bodhi, and Verithra?**  
 GlassMetric OS acts as the overarching nervous system and meta-telemetry layer above all three:
 - **BayesianPivot:** Supplies live funded account NAV, drawdowns, and execution discipline.
-- **Bet Bodhi:** Supplies on-chain Solana prediction market liquidity and EV tracking.
-- **East Labs:** Supplies commercial platform crucible pass rates and production build SLAs across regional nodes (HK, AUS, JP, PH).
+- **Bet Bodhi:** Supplies reconciled Polymarket & multi-DEX CLOB execution telemetry (eligible non-US desks).
+- **Verithra:** Supplies pre-execution invariant crucible pass rates, commit-risk telemetry, and Layer 00 host-integrity status.
 
 **What is the tech stack?**  
 Python 3.12, local SQLite WAL mode, POSIX filesystem-backed Markdown archives, Gemini multimodal intelligence for dispatch compilation, and Apple Silicon headless daemons.
