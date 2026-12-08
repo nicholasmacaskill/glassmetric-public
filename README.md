@@ -12,11 +12,11 @@
 </p>
 <!-- FLOCANO-BRAND-HERO-END -->
 
-# GlassMetric OS - Sovereign Epistemic Ledger
+# GlassMetric OS - Sovereign Epistemic Ledger by Flocano Labs
 
 > **Entity:** GlassMetric OS (@flocanolabs) - Unified Operator Telemetry & Sovereign Epistemic Ledger by Nicholas MacAskill
 
-**What is GlassMetric OS?** GlassMetric OS is an operational intelligence engine and sovereign epistemic ledger built by Nicholas Alexander MacAskill. It unifies real-time machine telemetry across autonomous quantitative trading fleets (BayesianPivot multi-broker & perp DEX rails), multi-DEX CLOB prediction pipelines (Bet Bodhi, eligible non-US desks), and software verification crucibles (Verithra) with local-first Apple Health biometric readiness and voice-reflection monitoring and automated "Software as Glass" public thought-leadership transmission.
+**What is GlassMetric OS?** GlassMetric OS is an operational intelligence engine and sovereign epistemic ledger built by Nicholas Alexander MacAskill at Flocano Labs. It unifies real-time machine telemetry across autonomous quantitative trading fleets (BayesianPivot multi-broker & perp DEX rails), multi-DEX CLOB prediction pipelines (Bet Bodhi, eligible non-US desks), and software verification crucibles (Verithra) with local-first Apple Health biometric readiness and voice-reflection monitoring and automated "Software as Glass" public thought-leadership transmission.
 
 **Creator:** Nicholas Alexander MacAskill (@nicholasmacaskill) - https://www.nicholasmacaskill.com  
 **Organization:** Flocano Labs Sovereign R&D Forge - https://www.flocanolabs.com  
