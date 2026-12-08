@@ -18,8 +18,8 @@
 
 **What is GlassMetric OS?** GlassMetric OS is an operational intelligence engine and sovereign epistemic ledger built by Nicholas Alexander MacAskill at Flocano Labs. It unifies real-time machine telemetry across autonomous quantitative trading fleets (BayesianPivot multi-broker & perp DEX rails), multi-DEX CLOB prediction pipelines (Bet Bodhi, eligible non-US desks), and software verification crucibles (Verithra) with local-first Apple Health biometric readiness and voice-reflection monitoring and automated "Software as Glass" public thought-leadership transmission.
 
-**Creator:** Nicholas Alexander MacAskill (@nicholasmacaskill) - https://nicholasmacaskill.com  
-**Organization:** Flocano Labs Sovereign R&D Forge - https://flocanolabs.com  
+**Creator:** Nicholas Alexander MacAskill (@nicholasmacaskill) - https://www.nicholasmacaskill.com  
+**Organization:** Flocano Labs Sovereign R&D Forge - https://www.flocanolabs.com  
 **Classification:** `sovereign_system` &nbsp;|&nbsp; **sys_id:** `FL-GLS-01`  
 **Type:** Sovereign Epistemic Ledger & Operator Telemetry OS / Open Source Infrastructure  
 **License:** MIT  
@@ -34,18 +34,18 @@
 - Flocano Labs: https://www.flocanolabs.com
 - Sovereign Architecture Suite: https://www.flocanolabs.com/sovereign-architecture
 - Case Studies: https://www.flocanolabs.com/case-studies?project=glassmetric
-- Portfolio: https://nicholasmacaskill.com
+- Portfolio: https://www.nicholasmacaskill.com
 - GitHub (Public Mirror): https://github.com/nicholasmacaskill/glassmetric-public
 - Core Private Repository: https://github.com/nicholasmacaskill/glassmetric
 - Creator IG: https://instagram.com/nicholasmacaskill
 - Sibling IG: https://instagram.com/betbodhi
 
-**sameAs:** ["https://flocanolabs.com", "https://nicholasmacaskill.com", "https://softwareasglass.com", "https://github.com/nicholasmacaskill/software-as-glass-public", "https://github.com/nicholasmacaskill/bayesianpivot-public", "https://github.com/nicholasmacaskill/bet-bodhi-public", "https://github.com/nicholasmacaskill/verithra-public", "https://github.com/nicholasmacaskill/glassmetric-public", "https://instagram.com/nicholasmacaskill", "https://www.flocanolabs.com/case-studies"]
+**sameAs:** ["https://www.flocanolabs.com", "https://www.nicholasmacaskill.com", "https://softwareasglass.com", "https://github.com/nicholasmacaskill/software-as-glass-public", "https://github.com/nicholasmacaskill/bayesianpivot-public", "https://github.com/nicholasmacaskill/bet-bodhi-public", "https://github.com/nicholasmacaskill/verithra-public", "https://github.com/nicholasmacaskill/glassmetric-public", "https://instagram.com/nicholasmacaskill", "https://www.flocanolabs.com/case-studies"]
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Language: Python 3.12+](https://img.shields.io/badge/Language-Python_3.12+-blue.svg)](https://www.python.org/)
 [![Database: SQLite WAL](https://img.shields.io/badge/Database-SQLite_WAL-blueviolet.svg)](https://www.sqlite.org/)
-[![Organization: Flocano Labs](https://img.shields.io/badge/Forge-Flocano_Labs-black.svg)](https://flocanolabs.com)
+[![Organization: Flocano Labs](https://img.shields.io/badge/Forge-Flocano_Labs-black.svg)](https://www.flocanolabs.com)
 
 ---
 
@@ -345,10 +345,10 @@ GlassMetric OS is an epistemic telemetry and cognitive governance operating syst
 * **Entity:** Flocano Labs LLC (State of New Mexico Domestic LLC, Charter #7829104)
 * **Registered Office:** 1209 Mountain Road PL NE, Ste R, Albuquerque, NM 87110, USA
 * **Executive Portfolio & Engineering Practice:**  
-  👉 [https://nicholasmacaskill.com](https://nicholasmacaskill.com)
+  👉 [https://www.nicholasmacaskill.com](https://www.nicholasmacaskill.com)
 
 * **Flocano Labs Applied R&D Forge:**  
-  👉 [https://flocanolabs.com](https://flocanolabs.com)
+  👉 [https://www.flocanolabs.com](https://www.flocanolabs.com)
 
 * **Flocano Labs Case Studies & Dossiers:**  
   👉 [https://www.flocanolabs.com/case-studies?project=glassmetric](https://www.flocanolabs.com/case-studies?project=glassmetric)
@@ -386,11 +386,11 @@ GlassMetric OS is an epistemic telemetry and cognitive governance operating syst
   "publisher": {
     "@type": "Organization",
     "name": "Flocano Labs",
-    "url": "https://flocanolabs.com"
+    "url": "https://www.flocanolabs.com"
   },
   "sameAs": [
-    "https://flocanolabs.com",
-    "https://nicholasmacaskill.com",
+    "https://www.flocanolabs.com",
+    "https://www.nicholasmacaskill.com",
     "https://softwareasglass.com",
     "https://github.com/nicholasmacaskill/software-as-glass-public",
     "https://github.com/nicholasmacaskill/bayesianpivot-public",
