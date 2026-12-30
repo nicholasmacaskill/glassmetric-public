@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0.0",
+  "dossierId": "glassmetric-sqlite-wal-telemetry",
+  "provenanceTier": [
+    "HOSTILE_CHAOS_SIMULATION",
+    "EXTERNAL_CI_CORPUS"
+  ],
+  "githubRepository": "nicholasmacaskill/glassmetric-public",
+  "githubRunId": "52814230356",
+  "githubRunUrl": "https://github.com/nicholasmacaskill/glassmetric-public/actions/runs/52814230356",
+  "commitSha": "ec4043e70dc4b71229f4746679dfaadd0307c987",
+  "runnerOs": "linux-x86_64 (Linux)",
+  "nodeVersion": "python-3.12.16",
+  "timestampUtc": "2026-12-30T18:54:57.260823Z",
+  "externalInputs": [
+    {
+      "kind": "sqlite-wal-sigkill-chaos-harness",
+      "engine": "Python 3.12.16 sqlite3",
+      "journalMode": "WAL",
+      "synchronous": "FULL",
+      "crashWaves": 5,
+      "sigkillsDelivered": 10
+    }
+  ],
+  "metrics": {
+    "sigkillsDelivered": 10,
+    "acknowledgedCommitsVerified": 1042,
+    "lostCommittedTransactions": 0,
+    "totalPersistedRows": 2045,
+    "finalPragmaIntegrityCheck": "ok",
+    "singleWriterP50LatencyMs": 0.1984,
+    "singleWriterP99LatencyMs": 0.7573,
+    "elapsedMs": 1076.2,
+    "waveRecoveryTrace": [
+      {
+        "wave": 1,
+        "sigkillsInWave": 2,
+        "integrityCheck": "ok",
+        "totalRowsAfterRecovery": 1269
+      },
+      {
+        "wave": 2,
+        "sigkillsInWave": 2,
+        "integrityCheck": "ok",
+        "totalRowsAfterRecovery": 1600
+      },
+      {
+        "wave": 3,
+        "sigkillsInWave": 2,
+        "integrityCheck": "ok",
+        "totalRowsAfterRecovery": 1739
+      },
+      {
+        "wave": 4,
+        "sigkillsInWave": 2,
+        "integrityCheck": "ok",
+        "totalRowsAfterRecovery": 2014
+      },
+      {
+        "wave": 5,
+        "sigkillsInWave": 2,
+        "integrityCheck": "ok",
+        "totalRowsAfterRecovery": 2045
+      }
+    ]
+  },
+  "observedFailureBoundaries": [
+    "SIGKILL chaos proves ACID durability and zero database corruption across abrupt OS process termination under PRAGMA synchronous=FULL on local storage; it does not protect against physical disk failure or consumer cloud-sync file locking.",
+    "This harness objectively verifies the SQLite WAL telemetry persistence layer; qualitative personal acoustic reflection outcomes remain N=1 operator self-observations."
+  ],
+  "reproduceCommand": "git clone https://github.com/nicholasmacaskill/glassmetric-public.git && cd glassmetric-public/verification && python3 suite_3b_sqlite_wal_sigkill_chaos.py",
+  "receiptSha256": "b814b4ee86a644d23671639896a11270b0d55dcf8ec2ea32c1062a84d70cf263"
+}
