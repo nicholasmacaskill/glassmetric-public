@@ -72,16 +72,22 @@ const waveSummaries = [];
 
 for (let wave = 1; wave <= WAVES; wave++) {
   const child1 = spawn(process.execPath, [process.argv[1], "--child-writer", "--wave", String(wave)], { stdio: "ignore" });
-  const child2 = spawn(process.execPath, [process.execPath ? process.argv[1] : "", "--child-writer", "--wave", String(wave * 10 + 1)], { stdio: "ignore" });
+  const child2 = spawn(process.execPath, [process.argv[1], "--child-writer", "--wave", String(wave * 10 + 1)], { stdio: "ignore" });
+  const waitExit = (c) =>
+    c.exitCode !== null || c.signalCode !== null
+      ? Promise.resolve()
+      : new Promise((resolve) => {
+          c.once("close", resolve);
+          c.once("exit", resolve);
+        });
+  const p1 = waitExit(child1);
+  const p2 = waitExit(child2);
 
   // Wait 90–140ms while both child processes hammer WAL concurrently, then SIGKILL both mid-flight
   await new Promise((r) => setTimeout(r, 90 + wave * 12));
   try { child1.kill("SIGKILL"); sigkillsDelivered += 1; } catch {}
   try { child2.kill("SIGKILL"); sigkillsDelivered += 1; } catch {}
-  await Promise.all([
-    new Promise((r) => child1.once("exit", r)),
-    new Promise((r) => child2.once("exit", r)),
-  ]);
+  await Promise.all([p1, p2]);
 
   // Immediately reopen WAL DB after hard SIGKILL and verify integrity
   const checkDb = new DatabaseSync(DB_PATH);
