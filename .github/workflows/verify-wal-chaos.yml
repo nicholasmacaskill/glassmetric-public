@@ -15,20 +15,20 @@ permissions:
 
 jobs:
   verify-wal-chaos:
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Setup Node.js 22
-        uses: actions/setup-node@v4
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
         with:
-          node-version: "22"
+          python-version: "3.12"
 
       - name: Run Suite 3B — SQLite WAL SIGKILL Crash-Recovery Chaos Proof
         working-directory: verification
-        run: node suite-3b-sqlite-wal-sigkill-chaos.mjs
+        run: python3 suite_3b_sqlite_wal_sigkill_chaos.py
 
       - name: Generate Sigstore Build Provenance Attestation for Receipts
         uses: actions/attest-build-provenance@v2
