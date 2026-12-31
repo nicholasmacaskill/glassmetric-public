@@ -9,7 +9,8 @@
   <a href="https://www.glassmetric.com">glassmetric.com</a> &nbsp;·&nbsp;
   <a href="https://www.flocanolabs.com/sovereign-architecture">Sovereign Architecture</a> &nbsp;·&nbsp;
   <a href="https://www.flocanolabs.com/case-studies?project=glassmetric">Engineering Dossiers</a> &nbsp;·&nbsp;
-  <a href="https://doi.org/10.5281/zenodo.25813033">CERN DOI 10.5281/zenodo.25813033</a>
+  <a href="https://doi.org/10.5281/zenodo.25813033">CERN DOI 25813033</a> &nbsp;·&nbsp;
+  <a href="https://doi.org/10.5281/zenodo.25819239">CERN DOI 25819239</a>
 </p>
 <!-- FLOCANO-BRAND-HERO-END -->
 
@@ -20,7 +21,8 @@
 > **Classification:** `sovereign_system` &nbsp;|&nbsp; **sys_id:** `FL-GLS-01` &nbsp;|&nbsp; **License:** MIT
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![CERN Zenodo DOI](https://img.shields.io/badge/CERN%20DOI-10.5281%2Fzenodo.25813033-0F766E.svg)](https://doi.org/10.5281/zenodo.25813033)
+[![CERN DOI: Bounded Agency](https://img.shields.io/badge/CERN%20DOI-10.5281%2Fzenodo.25813033-0F766E.svg)](https://doi.org/10.5281/zenodo.25813033)
+[![CERN DOI: Modeling Breakdown](https://img.shields.io/badge/CERN%20DOI-10.5281%2Fzenodo.25819239-0F766E.svg)](https://doi.org/10.5281/zenodo.25819239)
 [![CI: Sigstore Verified](https://img.shields.io/badge/GitHub%20CI-Sigstore%20Attested-10B981.svg)](https://github.com/nicholasmacaskill/glassmetric-public/actions)
 [![Language: Python 3.12+](https://img.shields.io/badge/Language-Python_3.12+-3776AB.svg)](verification/suite_3b_sqlite_wal_sigkill_chaos.py)
 [![Persistence: SQLite WAL](https://img.shields.io/badge/Persistence-SQLite_WAL-6366F1.svg)](proofs/glassmetric-sqlite-wal-telemetry.json)
@@ -64,7 +66,7 @@ cd glassmetric-public/verification && python3 suite_3b_sqlite_wal_sigkill_chaos.
 | Plane I · Compute & Operator Containment | Section 5 · The Operator as Biological CPU |
 | :---: | :---: |
 | [![Bounded Agency — Four-Plane Two-Tier Containment Topology](https://www.flocanolabs.com/assets/essays/bounded-agency-hero.png)](https://www.flocanolabs.com/bounded-agency-containing-probabilistic-software) | [![Modeling Breakdown — Dual-Law Phase Inversion (C_prot vs. POI)](https://www.flocanolabs.com/assets/essays/modeling-breakdown-hero.png)](https://www.flocanolabs.com/modeling-breakdown-computational-phenomenology) |
-| **[Bounded Agency: Containing Probabilistic Software Across Six Production Systems](https://www.flocanolabs.com/bounded-agency-containing-probabilistic-software)**<br/>**CERN DOI:** [`10.5281/zenodo.25813033`](https://doi.org/10.5281/zenodo.25813033)<br/>Documents GlassMetric's local-first POSIX SQLite WAL telemetry daemon (`<0.12ms` local commits, `38 MB` RAM, `$0.00` cloud egress) measuring operator behavioral drift on the same timeline as autonomous execution fleets. | **[Modeling Breakdown: Why Equilibrium Models Decay and Embodied Signals Endure](https://www.flocanolabs.com/modeling-breakdown-computational-phenomenology)**<br/>Turns computational phenomenology inward: modeling Heideggerian praxical rupture and sympathetic tunnel vision in the solo operator holding root risk permissions before emotional variance corrupts live execution. |
+| **[Bounded Agency: Containing Probabilistic Software Across Six Production Systems](https://www.flocanolabs.com/bounded-agency-containing-probabilistic-software)**<br/>**CERN DOI:** [`10.5281/zenodo.25813033`](https://doi.org/10.5281/zenodo.25813033)<br/>Documents GlassMetric's local-first POSIX SQLite WAL telemetry daemon (`<0.12ms` local commits, `38 MB` RAM, `$0.00` cloud egress) measuring operator behavioral drift on the same timeline as autonomous execution fleets. | **[Modeling Breakdown: Why Equilibrium Models Decay and Embodied Signals Endure](https://www.flocanolabs.com/modeling-breakdown-computational-phenomenology)**<br/>**CERN DOI:** [`10.5281/zenodo.25819239`](https://doi.org/10.5281/zenodo.25819239)<br/>Turns computational phenomenology inward: modeling Heideggerian praxical rupture and sympathetic tunnel vision in the solo operator holding root risk permissions before emotional variance corrupts live execution. |
 
 ---
 
